@@ -1,5 +1,5 @@
 KINO1
-gen=2026-11-28T13:08
+gen=2026-11-28T20:04
 d0=2026-11-28
 d1=2026-11-29
 C|ABC Kino
@@ -72,7 +72,7 @@ F|Kasperltheater Zirbelzunder: der Kuchendieb|255
 F|Klara und die Sonne|12
 F|Kommissar Jennerwein - Hochsaison|12
 F|La Bola Negra|12
-F|Leica - Ein Jahrhundert in Bildern|12
+F|Leica - ein Jahrhundert in Bildern|12
 F|Lesung: MIRKO DROTSCHMANN: DAS ALTE ÄGYPTEN|255
 F|Lieblingsmenschen|6
 F|Lieblingsmenschen - Die außergewöhnliche Freundschaft von Agnes & Amir|6
@@ -158,14 +158,12 @@ S|0|9|28|780|0
 S|0|10|16|780|0
 S|0|10|61|780|0
 S|0|12|28|780|0
-S|0|17|13|790|0
 S|0|3|25|795|0
 S|0|9|16|795|0
 S|0|16|4|795|0
 S|0|2|97|810|0
 S|0|10|19|810|0
 S|0|14|79|810|0
-S|0|17|49|810|2
 S|0|6|43|820|0
 S|0|10|15|825|0
 S|0|10|79|825|0
@@ -219,7 +217,6 @@ S|0|2|50|900|0
 S|0|2|52|900|0
 S|0|9|51|900|0
 S|0|10|57|900|0
-S|0|17|5|900|0
 S|0|10|19|915|0
 S|0|16|52|915|0
 S|0|14|52|920|0
@@ -229,7 +226,6 @@ S|0|5|19|930|0
 S|0|8|19|930|0
 S|0|10|95|930|4
 S|0|12|95|930|1
-S|0|17|35|930|0
 S|0|6|77|940|0
 S|0|11|98|940|2
 S|0|15|9|950|0
