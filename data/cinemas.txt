@@ -1,5 +1,5 @@
 KINO1
-gen=2026-12-13T04:11
+gen=2026-12-13T19:12
 d0=2026-12-13
 d1=2026-12-14
 C|ABC Kino
@@ -25,7 +25,7 @@ F|2 Aile Aras?nda|12
 F|All of a Sudden|255
 F|Anatomie Eines Falls|12
 F|Asterix und das Königreich Nubien|0
-F|Auf der Suche nach der Weihnachtswerkstatt|0
+F|Auf der Suche nach der Weihnachtswerkstatt|255
 F|Barrio Triste|16
 F|Behemoth! - Stück meines Lebens|255
 F|Behemoth! - Stücke eines Lebens|12
@@ -123,7 +123,6 @@ S|0|10|73|675|0
 S|0|11|17|675|2
 S|0|14|30|675|0
 S|0|17|28|680|0
-S|0|18|28|680|0
 S|0|5|73|690|0
 S|0|6|50|690|0
 S|0|10|18|690|0
@@ -162,7 +161,6 @@ S|0|5|27|810|0
 S|0|9|20|810|0
 S|0|10|8|810|0
 S|0|10|22|810|0
-S|0|18|4|810|0
 S|0|4|18|815|0
 S|0|13|72|820|0
 S|0|2|44|825|0
@@ -318,7 +316,7 @@ S|0|14|24|1230|0
 S|0|15|60|1230|0
 S|0|16|75|1230|0
 S|0|17|40|1230|0
-S|0|18|69|1230|0
+S|0|18|69|1230|2
 S|0|1|75|1245|2
 S|0|2|33|1245|0
 S|0|9|75|1245|2
