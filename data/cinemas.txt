@@ -1,5 +1,5 @@
 KINO1
-gen=2026-12-19T10:31
+gen=2026-12-19T17:00
 d0=2026-12-19
 d1=2026-12-20
 C|ABC Kino
@@ -59,7 +59,7 @@ F|I Play Rocky|12
 F|Inside Out|255
 F|Janosch - Komm, wir finden einen Schatz!|0
 F|Jessy - Die Treppe in den Tod|16
-F|La bola negra|12
+F|La Bola Negra|12
 F|Lebewohl, meine Konkubine (1993)|12
 F|Leica - Ein Jahrhundert in Bildern|12
 F|Lieblingsmenschen|6
@@ -135,10 +135,7 @@ S|0|6|16|765|0
 S|0|11|65|765|0
 S|0|15|18|770|0
 S|0|0|29|780|0
-S|0|10|69|780|2
 S|0|16|5|780|4
-S|0|10|18|795|0
-S|0|10|37|795|2
 S|0|11|5|795|0
 S|0|17|32|800|2
 S|0|5|22|805|0
