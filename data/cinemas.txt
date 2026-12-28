@@ -1,5 +1,5 @@
 KINO1
-gen=2026-12-28T13:06
+gen=2026-12-28T22:39
 d0=2026-12-28
 d1=2026-12-29
 C|ABC Kino
@@ -53,7 +53,7 @@ F|Jumanji: Open World|12
 F|King|255
 F|Kochschule Schwarz|12
 F|Kommissar Jennerwein - Hochsaison|12
-F|La bola negra|12
+F|La Bola Negra|12
 F|Latte Igel und der magische Wasserstein|0
 F|Lebewohl, meine Konkubine|12
 F|Leica - Ein Jahrhundert in Bildern|12
@@ -137,7 +137,6 @@ S|0|5|29|840|0
 S|0|6|58|840|0
 S|0|11|3|840|0
 S|0|11|19|840|1
-S|0|16|15|840|0
 S|0|10|56|850|0
 S|0|16|18|850|2
 S|0|6|31|855|0
@@ -418,7 +417,7 @@ S|1|9|19|1050|0
 S|1|13|25|1050|4
 S|1|6|44|1065|0
 S|1|8|31|1065|0
-S|1|10|55|1065|0
+S|1|10|55|1065|2
 S|1|11|28|1065|1
 S|1|15|31|1065|0
 S|1|1|38|1080|0
